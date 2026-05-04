@@ -12,9 +12,9 @@ This project demonstrates core embedded systems concepts including I2C communica
 ## **Features**
 
 * I2C communication with SI7021 temperature sensor
-* Real-time temperature measurement (**Celsius to Fahrenheit conversion**)
+* Real-time temperature measurement (Celsius to Fahrenheit conversion)
 * LCD output using an I2C interface
-* UART debugging output (**115200 baud**)
+* UART debugging output (115200 baud)
 * I2C device scanning for debugging and validation
 
 ---
@@ -22,7 +22,7 @@ This project demonstrates core embedded systems concepts including I2C communica
 ## **Key Concepts Demonstrated**
 
 * STM32 HAL driver usage
-* I2C master communication (**transmit and receive**)
+* I2C master communication (transmit and receive)
 * Polling-based sensor data acquisition
 * Raw data processing and conversion
 * Peripheral initialization (**GPIO, I2C, UART**)
